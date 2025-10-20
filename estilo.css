@@ -1,0 +1,313 @@
+/* ---------- FONTES GERAIS ---------- */
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    background-color: #fff;
+    color: #333;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+  
+  /* ---------- TÍTULOS E CABEÇALHOS ---------- */
+  h1, h2, h3, header nav a, .card {
+    font-family: 'Chewy', cursive;
+  }
+  
+  /* ---------- CABEÇALHO ---------- */
+  header {
+    background: linear-gradient(90deg, #7A3E9D, #CFA9F0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+  }
+  
+  .logo img {
+    height: 80px;
+  }
+  
+  nav a {
+    color: #fff;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3em;
+    transition: 0.3s;
+  }
+  
+  nav a:hover {
+    color: #FFD84D;
+  }
+  
+  /* ---------- HERO ---------- */
+  .hero {
+    background: linear-gradient(180deg, #A5E1FF, #FFFFFF);
+    padding: 60px 20px;
+  }
+  
+  .hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+  }
+  
+  .hero-content img {
+    width: 45%;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .hero-content p {
+    font-size: 1.3em;
+    color: #4B2E83;
+    max-width: 600px;
+    line-height: 1.8;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  /* ---------- CARTÕES ---------- */
+  .cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: #FFF4D6;
+    padding: 50px 0;
+  }
+  
+  .card {
+    background: #FFD84D;
+    width: 270px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    color: #4B2E83;
+    font-weight: 600;
+    font-size: 1.4em;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    background: #FFE680;
+    transform: scale(1.05);
+  }
+  
+  /* ---------- SEÇÃO SOBRE ---------- */
+  .sobre {
+    background: linear-gradient(180deg, #CFA9F0, #A5E1FF);
+    color: #4B2E83;
+    padding: 60px 40px;
+  }
+  
+  .sobre h2 {
+    text-align: center;
+    font-size: 2.6em;
+    margin-bottom: 25px;
+  }
+  
+  .sobre h3 {
+    text-align: center;
+    font-size: 1.9em;
+    margin-top: 40px;
+  }
+  
+  .texto-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .texto-img img {
+    width: 40%;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .texto-img p {
+    width: 45%;
+    font-size: 1.2em;
+    line-height: 1.9;
+    font-family: 'Quicksand', sans-serif;
+  }
+  .texto-img-verde{
+    width: 100%;
+    background-color: #B6F2B6;
+    padding: 25px 10px;
+    border-radius: 25px;
+    margin-top: 25px;
+    display: flex;
+ 
+  }
+  .texto-img-verde p{
+font-size: 1.5rem;
+padding: 10px;
+  }
+  .texto-img-verde img{
+    width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2)
+  
+  }
+  .imagem-texto{
+display: flex;
+align-items: top;
+  }
+  .imagem-texto p{
+    padding: 20px;
+  }
+ #papai{
+    width: 950px;
+ }
+  /* ---------- TABELA DE NOTAS ---------- */
+  .notas {
+    background: linear-gradient(180deg, #7A3E9D, #CFA9F0);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  
+  .notas h2 {
+    margin-bottom: 25px;
+    font-size: 2.3em;
+  }
+  
+  table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    color: #333;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-size: 1.1em;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  th {
+    background-color: #FFD84D;
+    color: #4B2E83;
+    padding: 15px;
+  }
+  
+  td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+  }
+  
+  /* ---------- DESEMPENHO DO ALUNO ---------- */
+  .desempenho {
+    background: #7A3E9D;
+    color: white;
+    padding: 60px 25px;
+    text-align: center;
+  }
+  
+  .caixas {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .verde {
+    background: #B6F2B6;
+    color: #333;
+    padding: 30px;
+    border-radius: 25px;
+    width: 370px;
+    font-size: 1.1em;
+  }
+  
+  .comentario {
+    width: 370px;
+    padding: 30px;
+    background: white;
+    color: #4B2E83;
+    border-radius: 25px;
+    font-size: 1.1em;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  /* ---------- LOGIN ---------- */
+  .login {
+    background: linear-gradient(180deg, #7A3E9D, #CFA9F0);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .login form {
+    background: #FFFFFF;
+    padding: 50px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  .login input {
+    display: block;
+    width: 280px;
+    margin: 12px auto;
+    padding: 15px;
+    border: 2px solid #CFA9F0;
+    border-radius: 12px;
+    outline: none;
+    font-size: 1em;
+  }
+  
+  button {
+    background: #FFD84D;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #4B2E83;
+    font-family: 'Chewy', cursive;
+    font-size: 1.1em;
+  }
+  
+  /* ---------- AGENDAR VISITA ---------- */
+  .agendar {
+    background: linear-gradient(180deg, #A5E1FF, #FFFFFF);
+    text-align: center;
+    padding: 60px 30px;
+  }
+  
+  .agendar h2 {
+    color: #4B2E83;
+    margin-bottom: 25px;
+    font-size: 2.3em;
+  }
+  
+  .agendar form {
+    background: #7A3E9D;
+    color: white;
+    display: inline-block;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-size: 1.1em;
+    font-family: 'Quicksand', sans-serif;
+  }
+  
+  .imagem-texto p {
+    width: 50%;
+    color: #4B2E83;
+    font-size: 1.2em;
+    line-height: 1.9;
+  }
+  .imagem-texto img{
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
